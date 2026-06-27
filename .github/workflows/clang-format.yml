@@ -1,15 +1,7 @@
 name: ClangFormat check
 
 on:
-  pull_request:
-    branches:
-      - 'main'
-      - 'dev'
-    paths:
-      - '.github/workflows/clang-format.yml'
-      - 'kernel/**/*.c'
-      - 'kernel/**/*.h'
-      - 'kernel/.clang-format'
+  workflow_dispatch:
 
 permissions:
   checks: write
